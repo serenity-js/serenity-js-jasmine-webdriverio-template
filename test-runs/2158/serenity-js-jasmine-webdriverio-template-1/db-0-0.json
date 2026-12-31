@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-31T18:55:10.558Z",
+  "finishedAt": "2026-12-31T18:55:13.215Z",
+  "outcomes": {
+    "passed": 2,
+    "failed": 0,
+    "pending": 0,
+    "skipped": 0,
+    "compromised": 0,
+    "error": 0
+  },
+  "scenes": [
+    {
+      "name": "offers a web testing tutorial",
+      "category": "serenity-js website",
+      "outcome": {
+        "code": 64
+      },
+      "duration": 879,
+      "startedAt": "2026-12-31T18:55:10.558Z",
+      "source": {
+        "path": "unknown",
+        "line": 0
+      },
+      "tags": [
+        {
+          "type": "browser",
+          "name": "chrome 159.0.8154.112"
+        },
+        {
+          "type": "platform",
+          "name": "linux"
+        },
+        {
+          "type": "feature",
+          "name": "serenity-js website"
+        },
+        {
+          "type": "module",
+          "name": "serenity-js-jasmine-webdriverio-template"
+        }
+      ],
+      "activities": [
+        {
+          "type": "Task",
+          "name": "Alice navigates to \"https://serenity-js.org\"",
+          "outcome": {
+            "code": 64
+          },
+          "duration": 771,
+          "startedAt": "2026-12-31T18:55:10.577Z",
+          "children": [],
+          "location": {
+            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+            "line": 36,
+            "column": 22
+          }
+        },
+        {
+          "type": "Task",
+          "name": "Alice ensures that the text of page element located by id ('cta-start-automating') does equal \"Start automating 🚀\"",
+          "outcome": {
+            "code": 64
+          },
+          "duration": 45,
+          "startedAt": "2026-12-31T18:55:11.359Z",
+          "children": [],
+          "location": {
+            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+            "line": 37,
+            "column": 20
+          }
+        }
+      ],
+      "cast": [
+        {
+          "name": "Alice",
+          "abilities": [
+            {
+              "name": "PerformActivities"
+            },
+            {
+              "name": "AnswerQuestions"
+            },
+            {
+              "name": "RaiseErrors"
+            },
+            {
+              "name": "ScheduleWork",
+              "details": "{\"scheduler\":{\"clock\":{\"timeAdjustment\":{\"milliseconds\":0}},\"interactionTimeout\":{\"milliseconds\":5000}}}"
+            },
+            {
+              "name": "BrowseTheWebWithWebdriverIO"
+            },
+            {
+              "name": "TakeNotes",
+              "details": "{\"notepad\":{}}"
+            },
+            {
+              "name": "CallAnApi",
+              "details": "{\"baseURL\":\"https://serenity-js.org/\",\"headers\":{\"common\":{\"Accept\":\"application/json, text/plain, */*\"}},\"timeout\":10000}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "offers examples to help you practice test automation",
+      "category": "serenity-js website",
+      "outcome": {
+        "code": 64
+      },
+      "duration": 1775,
+      "startedAt": "2026-12-31T18:55:11.440Z",
+      "source": {
+        "path": "unknown",
+        "line": 0
+      },
+      "tags": [
+        {
+          "type": "browser",
+          "name": "chrome 159.0.8154.112"
+        },
+        {
+          "type": "platform",
+          "name": "linux"
+        },
+        {
+          "type": "feature",
+          "name": "serenity-js website"
+        },
+        {
+          "type": "module",
+          "name": "serenity-js-jasmine-webdriverio-template"
+        }
+      ],
+      "activities": [
+        {
+          "type": "Task",
+          "name": "Apisitt ensures all GitHub systems are operational",
+          "outcome": {
+            "code": 64
+          },
+          "duration": 131,
+          "startedAt": "2026-12-31T18:55:11.447Z",
+          "children": [
+            {
+              "type": "Task",
+              "name": "Apisitt sends a GET request to 'https://www.githubstatus.com/api/v2/status.json'",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 97,
+              "startedAt": "2026-12-31T18:55:11.447Z",
+              "children": [],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+                "line": 66,
+                "column": 26
+              },
+              "restQuery": {
+                "method": "GET",
+                "url": "https://www.githubstatus.com/api/v2/status.json",
+                "requestHeaders": "Accept: application/json, text/plain, */*\nUser-Agent: axios/1.19.0\nAccept-Encoding: gzip, compress, deflate, br",
+                "statusCode": 200,
+                "responseHeaders": "content-type: application/json; charset=utf-8\ncontent-length: 215\nconnection: close\ndate: Thu, 31 Dec 2026 18:54:58 GMT\nx-download-options: noopen\nx-permitted-cross-domain-policies: none\nreferrer-policy: strict-origin-when-cross-origin\nx-statuspage-version: d0b79fa4652d6ec85d296a596898c75ab1768d58\nstrict-transport-security: max-age=259200\nx-statuspage-skip-logging: true\naccess-control-allow-origin: *\ncache-control: max-age=10, public, s-maxage=10, stale-while-revalidate=20, stale-if-error=3600\nx-pollinator-metadata-service: status-page-web-pages\nx-runtime: 0.132924\nserver: AtlassianEdge\naccept-ranges: bytes\nx-content-type-options: nosniff\nx-xss-protection: 1; mode=block\natl-traceid: 19993af950a349f99a36fccf3290923f\natl-request-id: 19993af9-50a3-49f9-9a36-fccf3290923f\nreport-to: {\"endpoints\": [{\"url\": \"https://dz8aopenkvv6s.cloudfront.net\"}], \"group\": \"endpoint-1\", \"include_subdomains\": true, \"max_age\": 600}\nnel: {\"failure_fraction\": 0.01, \"include_subdomains\": true, \"max_age\": 600, \"report_to\": \"endpoint-1\"}\netag: W/\"3daa89760d89501aca1738aa7d91b34c\"\nvary: Accept,Accept-Encoding\nx-cache: Hit from cloudfront\nvia: 1.1 90dff5f9a9481776d6a3b2f41fb6198a.cloudfront.net (CloudFront)\nx-amz-cf-pop: IAD12-P5\nalt-svc: h3=\":443\"; ma=86400\nx-amz-cf-id: v4Ns745Fg66xEoGyI3eLwUFRPc3vDVvySg3tat1xFtCOTKfsrhIP4Q==\nage: 13",
+                "responseBody": "{\n    \"page\": {\n        \"id\": \"kctbh9vrtdwd\",\n        \"name\": \"GitHub\",\n        \"url\": \"https://www.githubstatus.com\",\n        \"time_zone\": \"Etc/UTC\",\n        \"updated_at\": \"2026-12-31T15:14:16.090Z\"\n    },\n    \"status\": {\n        \"indicator\": \"none\",\n        \"description\": \"All Systems Operational\"\n    }\n}"
+              },
+              "artifacts": [
+                {
+                  "path": "test-runs/2158/serenity-js-jasmine-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-54c156f0e6.json",
+                  "type": "screenshot"
+                }
+              ]
+            },
+            {
+              "type": "Task",
+              "name": "Apisitt ensures that the status of the last response does equal 200",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 1,
+              "startedAt": "2026-12-31T18:55:11.555Z",
+              "children": [],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+                "line": 66,
+                "column": 26
+              }
+            },
+            {
+              "type": "Task",
+              "name": "Apisitt ensures that GitHub Status does equal \"All Systems Operational\"",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 1,
+              "startedAt": "2026-12-31T18:55:11.566Z",
+              "children": [],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+                "line": 66,
+                "column": 26
+              }
+            }
+          ],
+          "location": {
+            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+            "line": 66,
+            "column": 26
+          }
+        },
+        {
+          "type": "Task",
+          "name": "Wendy starts with a list containing 3 items",
+          "outcome": {
+            "code": 64
+          },
+          "duration": 1040,
+          "startedAt": "2026-12-31T18:55:11.622Z",
+          "children": [
+            {
+              "type": "Task",
+              "name": "Wendy creates an empty todo list",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 533,
+              "startedAt": "2026-12-31T18:55:11.622Z",
+              "children": [
+                {
+                  "type": "Task",
+                  "name": "Wendy navigates to \"https://todo-app.serenity-js.org/\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 387,
+                  "startedAt": "2026-12-31T18:55:11.622Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 34,
+                    "column": 22
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy ensures that website title does equal \"Serenity/JS TodoApp\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 25,
+                  "startedAt": "2026-12-31T18:55:12.020Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+                    "line": 71,
+                    "column": 22
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy waits until \"What needs to be done?\" input box does become visible",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 52,
+                  "startedAt": "2026-12-31T18:55:12.056Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 34,
+                    "column": 22
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy empties local storage if needed",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 25,
+                  "startedAt": "2026-12-31T18:55:12.119Z",
+                  "children": [
+                    {
+                      "type": "Task",
+                      "name": "Wendy checks whether <<persisted items>>.length does have value greater than 0",
+                      "outcome": {
+                        "code": 64
+                      },
+                      "duration": 15,
+                      "startedAt": "2026-12-31T18:55:12.119Z",
+                      "children": [],
+                      "location": {
+                        "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                        "line": 20,
+                        "column": 22
+                      }
+                    }
+                  ],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 20,
+                    "column": 22
+                  }
+                }
+              ],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                "line": 34,
+                "column": 22
+              }
+            },
+            {
+              "type": "Task",
+              "name": "Wendy records an item called 'Buy dog food'",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 159,
+              "startedAt": "2026-12-31T18:55:12.165Z",
+              "children": [
+                {
+                  "type": "Task",
+                  "name": "Wendy enters \"Buy dog food\" into \"What needs to be done?\" input box",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 38,
+                  "startedAt": "2026-12-31T18:55:12.165Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 40,
+                    "column": 38
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 63,
+                  "startedAt": "2026-12-31T18:55:12.214Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 41,
+                    "column": 34
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy waits until the text of displayed items does contain \"Buy dog food\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 27,
+                  "startedAt": "2026-12-31T18:55:12.287Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 35,
+                    "column": 47
+                  }
+                }
+              ],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                "line": 35,
+                "column": 47
+              }
+            },
+            {
+              "type": "Task",
+              "name": "Wendy records an item called 'Feed the dog'",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 144,
+              "startedAt": "2026-12-31T18:55:12.335Z",
+              "children": [
+                {
+                  "type": "Task",
+                  "name": "Wendy enters \"Feed the dog\" into \"What needs to be done?\" input box",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 32,
+                  "startedAt": "2026-12-31T18:55:12.335Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 40,
+                    "column": 38
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 46,
+                  "startedAt": "2026-12-31T18:55:12.377Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 41,
+                    "column": 34
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy waits until the text of displayed items does contain \"Feed the dog\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 36,
+                  "startedAt": "2026-12-31T18:55:12.433Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 35,
+                    "column": 47
+                  }
+                }
+              ],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                "line": 35,
+                "column": 47
+              }
+            },
+            {
+              "type": "Task",
+              "name": "Wendy records an item called \"Book a vet's appointment\"",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 162,
+              "startedAt": "2026-12-31T18:55:12.490Z",
+              "children": [
+                {
+                  "type": "Task",
+                  "name": "Wendy enters \"Book a vet's appointment\" into \"What needs to be done?\" input box",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 40,
+                  "startedAt": "2026-12-31T18:55:12.490Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 40,
+                    "column": 38
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy presses key Enter in \"What needs to be done?\" input box",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 45,
+                  "startedAt": "2026-12-31T18:55:12.541Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 41,
+                    "column": 34
+                  }
+                },
+                {
+                  "type": "Task",
+                  "name": "Wendy waits until the text of displayed items does contain \"Book a vet's appointment\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 44,
+                  "startedAt": "2026-12-31T18:55:12.597Z",
+                  "children": [],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 35,
+                    "column": 47
+                  }
+                }
+              ],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                "line": 35,
+                "column": 47
+              }
+            }
+          ],
+          "location": {
+            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+            "line": 71,
+            "column": 22
+          }
+        },
+        {
+          "type": "Task",
+          "name": "Wendy marks the following items as completed: [ 'Buy dog food', 'Feed the dog' ]",
+          "outcome": {
+            "code": 64
+          },
+          "duration": 477,
+          "startedAt": "2026-12-31T18:55:12.672Z",
+          "children": [
+            {
+              "type": "Task",
+              "name": "Wendy marks an item called 'Buy dog food' as completed",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 259,
+              "startedAt": "2026-12-31T18:55:12.673Z",
+              "children": [
+                {
+                  "type": "Task",
+                  "name": "Wendy checks whether CSS classes of an item called 'Buy dog food' does not contain \"completed\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 249,
+                  "startedAt": "2026-12-31T18:55:12.673Z",
+                  "children": [
+                    {
+                      "type": "Task",
+                      "name": "Wendy toggles the completion status of an item called 'Buy dog food'",
+                      "outcome": {
+                        "code": 64
+                      },
+                      "duration": 196,
+                      "startedAt": "2026-12-31T18:55:12.715Z",
+                      "children": [
+                        {
+                          "type": "Task",
+                          "name": "Wendy clicks on toggle button of an item called 'Buy dog food'",
+                          "outcome": {
+                            "code": 64
+                          },
+                          "duration": 185,
+                          "startedAt": "2026-12-31T18:55:12.716Z",
+                          "children": [],
+                          "location": {
+                            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
+                            "line": 24,
+                            "column": 19
+                          }
+                        }
+                      ],
+                      "location": {
+                        "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
+                        "line": 13,
+                        "column": 31
+                      }
+                    }
+                  ],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 47,
+                    "column": 55
+                  }
+                }
+              ],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                "line": 47,
+                "column": 55
+              }
+            },
+            {
+              "type": "Task",
+              "name": "Wendy marks an item called 'Feed the dog' as completed",
+              "outcome": {
+                "code": 64
+              },
+              "duration": 196,
+              "startedAt": "2026-12-31T18:55:12.942Z",
+              "children": [
+                {
+                  "type": "Task",
+                  "name": "Wendy checks whether CSS classes of an item called 'Feed the dog' does not contain \"completed\"",
+                  "outcome": {
+                    "code": 64
+                  },
+                  "duration": 186,
+                  "startedAt": "2026-12-31T18:55:12.942Z",
+                  "children": [
+                    {
+                      "type": "Task",
+                      "name": "Wendy toggles the completion status of an item called 'Feed the dog'",
+                      "outcome": {
+                        "code": 64
+                      },
+                      "duration": 133,
+                      "startedAt": "2026-12-31T18:55:12.985Z",
+                      "children": [
+                        {
+                          "type": "Task",
+                          "name": "Wendy clicks on toggle button of an item called 'Feed the dog'",
+                          "outcome": {
+                            "code": 64
+                          },
+                          "duration": 122,
+                          "startedAt": "2026-12-31T18:55:12.985Z",
+                          "children": [],
+                          "location": {
+                            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
+                            "line": 24,
+                            "column": 19
+                          }
+                        }
+                      ],
+                      "location": {
+                        "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoListItem.ts",
+                        "line": 13,
+                        "column": 31
+                      }
+                    }
+                  ],
+                  "location": {
+                    "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                    "line": 47,
+                    "column": 55
+                  }
+                }
+              ],
+              "location": {
+                "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/serenity/todo-list-app/TodoList.ts",
+                "line": 47,
+                "column": 55
+              }
+            }
+          ],
+          "location": {
+            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+            "line": 76,
+            "column": 22
+          }
+        },
+        {
+          "type": "Task",
+          "name": "Wendy ensures that number of items left does equal 1",
+          "outcome": {
+            "code": 64
+          },
+          "duration": 24,
+          "startedAt": "2026-12-31T18:55:13.159Z",
+          "children": [],
+          "location": {
+            "path": "/__w/serenity-js-jasmine-webdriverio-template/serenity-js-jasmine-webdriverio-template/test/specs/serenity-js_website.spec.ts",
+            "line": 80,
+            "column": 20
+          }
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "test-runs/2158/serenity-js-jasmine-webdriverio-template-1/artifact-get-https---www-githubstatus-com-api-v2-status-json-54c156f0e6.json",
+          "type": "screenshot",
+          "activityId": "h5p4jcdqjhz24fiv4je6isme"
+        }
+      ],
+      "cast": [
+        {
+          "name": "Apisitt",
+          "abilities": [
+            {
+              "name": "PerformActivities"
+            },
+            {
+              "name": "AnswerQuestions"
+            },
+            {
+              "name": "RaiseErrors"
+            },
+            {
+              "name": "ScheduleWork",
+              "details": "{\"scheduler\":{\"clock\":{\"timeAdjustment\":{\"milliseconds\":0}},\"interactionTimeout\":{\"milliseconds\":5000}}}"
+            },
+            {
+              "name": "BrowseTheWebWithWebdriverIO"
+            },
+            {
+              "name": "TakeNotes",
+              "details": "{\"notepad\":{}}"
+            },
+            {
+              "name": "CallAnApi",
+              "details": "{\"baseURL\":\"https://serenity-js.org/\",\"headers\":{\"common\":{\"Accept\":\"application/json, text/plain, */*\"}},\"timeout\":10000}"
+            }
+          ]
+        },
+        {
+          "name": "Wendy",
+          "abilities": [
+            {
+              "name": "PerformActivities"
+            },
+            {
+              "name": "AnswerQuestions"
+            },
+            {
+              "name": "RaiseErrors"
+            },
+            {
+              "name": "ScheduleWork",
+              "details": "{\"scheduler\":{\"clock\":{\"timeAdjustment\":{\"milliseconds\":0}},\"interactionTimeout\":{\"milliseconds\":5000}}}"
+            },
+            {
+              "name": "BrowseTheWebWithWebdriverIO"
+            },
+            {
+              "name": "TakeNotes",
+              "details": "{\"notepad\":{}}"
+            },
+            {
+              "name": "CallAnApi",
+              "details": "{\"baseURL\":\"https://serenity-js.org/\",\"headers\":{\"common\":{\"Accept\":\"application/json, text/plain, */*\"}},\"timeout\":10000}"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tags": [
+    {
+      "type": "browser",
+      "name": "chrome 159.0.8154.112"
+    },
+    {
+      "type": "platform",
+      "name": "linux"
+    },
+    {
+      "type": "feature",
+      "name": "serenity-js website"
+    },
+    {
+      "type": "module",
+      "name": "serenity-js-jasmine-webdriverio-template"
+    }
+  ],
+  "testRunner": {
+    "name": "Jasmine",
+    "version": "6.3.0"
+  },
+  "systemContext": {
+    "nodeVersion": "v24.19.0",
+    "os": {
+      "name": "linux",
+      "version": "7.0.0-1024-azure",
+      "arch": "x64"
+    },
+    "serenityVersion": "3.45.8",
+    "runtime": {
+      "provider": "GitHub Actions",
+      "buildNumber": "2158",
+      "branch": "main",
+      "commit": "c939a201789981b06f83cd9da2f7ba57d3ec2b30",
+      "commitMessage": "chore(deps): declare tiny-types ^2.2.0 (#479)",
+      "commitAuthor": "Serenity/JS Agent",
+      "jobUrl": "https://github.com/serenity-js/serenity-js-jasmine-webdriverio-template/actions/runs/53020646243",
+      "workflow": "build",
+      "repositoryUrl": "https://github.com/serenity-js/serenity-js-jasmine-webdriverio-template",
+      "triggeredBy": "jan-molak"
+    },
+    "projectName": "serenity-js-jasmine-webdriverio-template",
+    "packageManager": "npm"
+  },
+  "testRunId": "2158",
+  "moduleId": "serenity-js-jasmine-webdriverio-template",
+  "attempt": 1
+}
